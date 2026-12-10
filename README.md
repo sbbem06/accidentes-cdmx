@@ -55,10 +55,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 ```
 
 ### 3. Preparar los archivos de datos
-El repositorio ya incluye el catálogo `data/CodigosPostales.csv`. Debido al límite de tamaño de archivos de GitHub (100 MB), el archivo histórico de incidentes del C5 no está alojado directamente en el repositorio:
-
-1. Descarga el conjunto de datos **"Incidentes viales reportados por C5"** desde el [Portal de Datos Abiertos de la CDMX](https://datos.cdmx.gob.mx/).
-2. Guarda o renombra el archivo como `inViales_2022_2024.csv` dentro de la carpeta `data/`.
+El repositorio ya incluye ambos archivos dentro de la carpeta `data/` (`inViales_2022_2024.csv` y `CodigosPostales.csv`), por lo que no es necesario descargar nada adicional. *(Nota: Debido a su tamaño, GitHub no muestra la vista previa web del CSV de incidentes, pero se descarga íntegro al clonar el repositorio).*
 
 ---
 
