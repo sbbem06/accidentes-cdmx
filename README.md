@@ -14,6 +14,7 @@ accidentes-cdmx/
 │   ├── procesador.py        # Clase ProcesadorVialCDMX: limpieza y cruce con CPs
 │   ├── analizador.py        # Clase AnalizadorVial: métricas y clustering K-Means
 │   └── visualizador.py      # Clase VisualizadorVial: generación de gráficas
+├── README.md                # Documentación del sistema
 ├── main.py                  # Orquestador principal del flujo de ejecución
 ├── pyproject.toml           # Configuración y dependencias del proyecto
-└── README.md                # Documentación del sistema
+└── uv.lock                  # Árbol exacto de dependencias resueltas por uv
