@@ -18,6 +18,7 @@ accidentes-cdmx/
 ├── main.py                  # Orquestador principal del flujo de ejecución
 ├── pyproject.toml           # Configuración y dependencias del proyecto
 └── uv.lock                  # Árbol exacto de dependencias resueltas por uv
+```
 
 ---
 
